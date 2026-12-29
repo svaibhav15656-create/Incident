@@ -1,4 +1,4 @@
-package com.example.incident;
+package com.example.incident.dto;
 
 import jakarta.validation.constraints.NotBlank;
 
