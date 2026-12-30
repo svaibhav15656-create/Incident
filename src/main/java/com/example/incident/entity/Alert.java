@@ -9,6 +9,7 @@ import java.time.Instant;
 public class Alert {
 
 
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
