@@ -6,7 +6,6 @@ import java.time.Instant;
 @Entity
 
 @Table(name = "alerts")
-@
 public class Alert {
 
 
