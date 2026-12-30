@@ -4,8 +4,11 @@ import jakarta.persistence.*;
 import java.time.Instant;
 
 @Entity
+
 @Table(name = "alerts")
+@
 public class Alert {
+
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
