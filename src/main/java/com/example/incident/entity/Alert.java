@@ -1,4 +1,4 @@
-package com.example.incident;
+package com.example.incident.entity;
 
 import jakarta.persistence.*;
 import java.time.Instant;
